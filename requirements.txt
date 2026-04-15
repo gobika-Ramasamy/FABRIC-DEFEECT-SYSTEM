@@ -1,0 +1,8 @@
+streamlit
+streamlit-oauth
+opencv-python-headless
+numpy
+pandas
+plotly
+Pillow
+requests
